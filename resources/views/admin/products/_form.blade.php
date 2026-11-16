@@ -12,7 +12,7 @@
 }}</textarea> 
 </label> 
 <label>Harga<input class="input" type="number" min="0" step="100" name="price" value="{{ old('price',$product
->price??0) }}" required> 
+->price??0) }}" required> 
 </label> 
 <label>Gambar<input class="input" type="file" name="image" accept="image/*"> 
 </label> 
