@@ -2,6 +2,7 @@
 
 use App\Http\Controllers\AuthController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\ProductCatalogController;
 
 Route::middleware('guest')->group(function () {
  Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
@@ -18,3 +19,5 @@ Route::put('/categories/{category}', [CategoryController::class, 'update'])->nam
 Route::delete('/categories/{category}', [CategoryController::class, 'destroy'])->name('categories.destroy'); 
 Route::resource('products', AdminProductController::class)->except('show'); 
 }); 
+Route::get('/', [ProductCatalogController::class, 'index'])->name('shop.index');  
+Route::get('/produk/{product:slug}', [ProductCatalogController::class, 'show'])->name('shop.show'); 
