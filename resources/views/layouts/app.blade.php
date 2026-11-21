@@ -4,6 +4,7 @@
     <meta charset="UTF-8"> 
     <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
     <title>@yield('title', 'Toko Laravel')</title> 
+    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
     <style> 
         *{box-sizing:border-box} body{margin:0;font-family:Arial,sans-serif;background:#f7f7f8;color:#222} 
         a{color:inherit;text-decoration:none}.container{max-width:1120px;margin:auto;padding:0 20px} 

@@ -6,8 +6,7 @@ use App\Models\Category;
 use App\Models\Product; 
 use Illuminate\Http\Request; 
 use Illuminate\View\View; 
-use App\Http\Controllers\ProductCatalogController;
- 
+
 class ProductCatalogController extends Controller 
 { 
     public function index(Request $request): View 

@@ -4,6 +4,7 @@
 <meta charset="UTF-8"> 
 <meta name="viewport" content="width=device-width,initial-scale=1.0"> 
 <title>@yield('title','Admin')</title> 
+<link rel="stylesheet" href="{{ asset('css/store.css') }}">
 <style>*{box-sizing:border-box}body{margin:0;font-family:Arial;background:#f5f5f5}.wrap{display:grid;grid-template
 columns:230px 1fr;min-height:100vh}.side{background:#161616;color:#fff;padding:24px}.side 
 a{display:block;color:#ddd;text-decoration:none;padding:10px 0}.side h2{margin
