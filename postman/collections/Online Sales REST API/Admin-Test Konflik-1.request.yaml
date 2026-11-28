@@ -1,0 +1,12 @@
+$kind: http-request
+name: Admin-Test Konflik
+url: http://127.0.0.1:8000/api/v1/admin/orders/3/status
+method: GET
+body:
+  type: json
+  content: "{\r\n  \"status\": \"shipped\"\r\n}"
+auth:
+  type: bearer
+  credentials:
+    token: 5|wuRjV8iXydNvy5d1Ldz232xzBmuISb6DTynACzOQb93bc236
+order: 18000

@@ -1,0 +1,19 @@
+$kind: http-request
+url: "{{base_url}}/admin/orders"
+method: GET
+headers:
+  Accept: application/json
+body:
+  type: json
+  content: "{\r
+
+    \  \"id\": 3,\r
+
+    \  \"status\": \"pending\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: 5|wuRjV8iXydNvy5d1Ldz232xzBmuISb6DTynACzOQb93bc236
+order: 14000
