@@ -13,13 +13,20 @@ return new class extends Migration
             $table->string('service', 80);
             $table->string('eta', 80)->nullable();
             $table->decimal('cost', 12, 2)->default(0);
+            $table->boolean('is_active')->default(true);
         });
     }
 
     public function down(): void
     {
         Schema::table('shipping_services', function (Blueprint $table) {
-            $table->dropColumn(['courier', 'service', 'eta', 'cost']);
+            $table->dropColumn([
+                'courier',
+                'service',
+                'eta',
+                'cost',
+                'is_active'
+            ]);
         });
     }
 };
