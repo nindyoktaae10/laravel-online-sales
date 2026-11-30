@@ -15,7 +15,7 @@ class CheckoutApiRequest extends FormRequest
  'address' => ['required', 'string', 'max:1000'],
  'shipping_service_id' => ['required', 'integer', 'exists:shipping_services,id'],
  'items' => ['required', 'array', 'min:1'],
- 'items.*.product_id' => ['required', 'integer', 'distinct', 'exists:products,id'],
+ 'items.*.product_id' => ['required', 'integer', 'distinct'],
  'items.*.quantity' => ['required', 'integer', 'min:1', 'max:100']
         ];
     }
